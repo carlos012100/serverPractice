@@ -4,12 +4,12 @@ const mongoose = require('mongoose')
 //create the app 
 const app = express();
 //define the port number 
-const PORT = process.env.PORT 
+const PORT = process.env.PORT || 3000
 //add middleware
 app.use(express.json())
 
 //define the mongoose expression
-const mongoRoute = 'mongodb+srv://carlospalacio_db_user:Parlante12@practicetest.rmitya9.mongodb.net/practice'
+const mongoRoute = 'mongodb+srv://carlospalacio_db_user:Parlante12@practicetest.rmitya9.mongodb.net/practiceTest'
 //create async function
 
 async function start ()
